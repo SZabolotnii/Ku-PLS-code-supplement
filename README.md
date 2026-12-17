@@ -1,5 +1,7 @@
 # Ku-PLS — code supplement
 
+[![Lean](https://github.com/SZabolotnii/Ku-PLS-code-supplement/actions/workflows/lean.yml/badge.svg)](https://github.com/SZabolotnii/Ku-PLS-code-supplement/actions/workflows/lean.yml)
+
 Everything needed to check two papers on functional partial least squares under
 weak moment conditions, by Serhii Zabolotnii (ORCID 0000-0003-0242-2234).
 
