@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   lean:
-    uses: SZabolotnii/lean-ci/.github/workflows/lean.yml@v1
+    uses: SZabolotnii/lean-ci/.github/workflows/lean.yml@f04317b17637bcd41dfa571e71294c3199345446 # v1
     with:
       roots: "KuPLS"
       extra-namespaces: "CFPLS"
